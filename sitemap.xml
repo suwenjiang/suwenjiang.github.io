@@ -11,51 +11,6 @@
   </url>
   
   <url>
-    <loc>https://blog.geoops.dev/2019/10/21/2019-10-21_deploy_static_files_in_nginx_docker/</loc>
-    
-    <lastmod>2026-12-20</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://blog.geoops.dev/2022/03/15/2022-03-15_deploy_hexo_in_github_actions/</loc>
-    
-    <lastmod>2026-12-20</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://blog.geoops.dev/2018/12/20/2022-03_Esri_Dev_Summit_Notes/</loc>
-    
-    <lastmod>2026-12-20</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://blog.geoops.dev/2022/03/15/2022-03_Use_Bigquery_in_ArcGIS/</loc>
-    
-    <lastmod>2026-12-20</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://blog.geoops.dev/2022/05/16/2022-05-16_Notes_using_conda/</loc>
-    
-    <lastmod>2026-12-20</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://blog.geoops.dev/2022/05/23/2022-05-23_Configure%20Poetry%20in%20Azure%20Pipeline/</loc>
     
     <lastmod>2026-12-20</lastmod>
@@ -93,6 +48,15 @@
   
   <url>
     <loc>https://blog.geoops.dev/2023/05/15/2023-05-15_geobookmarks/</loc>
+    
+    <lastmod>2026-12-20</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://blog.geoops.dev/2013/03/07/2013-03-07_postgisinstallation/</loc>
     
     <lastmod>2026-12-20</lastmod>
     
@@ -191,7 +155,7 @@
   </url>
   
   <url>
-    <loc>https://blog.geoops.dev/2016/05/07/2016-05-07_briefhistory1/</loc>
+    <loc>https://blog.geoops.dev/2016/05/09/2016-05-09-jsapinews/</loc>
     
     <lastmod>2026-12-20</lastmod>
     
@@ -200,7 +164,7 @@
   </url>
   
   <url>
-    <loc>https://blog.geoops.dev/2016/05/09/2016-05-09-jsapinews/</loc>
+    <loc>https://blog.geoops.dev/2016/05/07/2016-05-07_briefhistory1/</loc>
     
     <lastmod>2026-12-20</lastmod>
     
@@ -371,7 +335,43 @@
   </url>
   
   <url>
-    <loc>https://blog.geoops.dev/2013/03/07/2013-03-07_postgisinstallation/</loc>
+    <loc>https://blog.geoops.dev/2019/10/21/2019-10-21_deploy_static_files_in_nginx_docker/</loc>
+    
+    <lastmod>2026-12-20</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://blog.geoops.dev/2022/03/15/2022-03-15_deploy_hexo_in_github_actions/</loc>
+    
+    <lastmod>2026-12-20</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://blog.geoops.dev/2018/12/20/2022-03_Esri_Dev_Summit_Notes/</loc>
+    
+    <lastmod>2026-12-20</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://blog.geoops.dev/2022/03/15/2022-03_Use_Bigquery_in_ArcGIS/</loc>
+    
+    <lastmod>2026-12-20</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://blog.geoops.dev/2022/05/16/2022-05-16_Notes_using_conda/</loc>
     
     <lastmod>2026-12-20</lastmod>
     
